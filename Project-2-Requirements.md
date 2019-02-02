@@ -14,3 +14,17 @@
 * Incorporate Authentication (JSON Web Tokens, Sessions, Etc.)
 * Use an existing public dataset to power the database
 * Create a migration strategy for sharing data across team members e.g. a seed/schema.sql file.
+
+**Presentation Requirements**
+* You will also be responsible for preparing a 10 minute presentation.
+* This will be a formal presentation. 
+* One in which you explain in detail:
+   * Your overall application’s concept
+   * The motivation for its development
+   * Your design process
+   * The technologies you used (and briefly how they work)
+   * A demonstration of its functionality
+   * Directions for future development
+* Treat the presentation seriously! 
+* Talking intelligently about tech > doing tech sometimes. 
+
