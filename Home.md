@@ -15,4 +15,8 @@
     * Including blog posts, etc.
 1. User Login Page
 1. Post Recipe
-1. Search 
+1. Search
+
+* Initial Ideas
+![idea image](assets/img/initial_ideas.jpg)
+
