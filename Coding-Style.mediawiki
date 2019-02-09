@@ -9,33 +9,54 @@
 ***# CR/LF(Windows) or LF(Unix/MacOS)
 ***# ... and so on
 <pre>
-$cat .eslintrc.js
-module.exports = {
-    "env": {
-        "browser": true,
-        "es6": false
-    },
-    "extends": "eslint:recommended",
-    "parserOptions": {
-        "ecmaVersion": 2015
-    },
-    "rules": {
-        "indent": [
-            "error",
-            "tab"
-        ],
-        "linebreak-style": [
-            "error",
-            "unix"
-        ],
-        "quotes": [
-            "error",
-            "single"
-        ],
-        "semi": [
-            "error",
-            "always"
-        ]
-    }
-};
+     $cat .eslintrc.js
+     module.exports = {
+         "env": {
+             "browser": true,
+             "es6": false
+         },
+         "extends": "eslint:recommended",
+         "parserOptions": {
+             "ecmaVersion": 2015
+         },
+         "rules": {
+             "indent": [
+                 "error",
+                 "tab"
+             ],
+             "linebreak-style": [
+                 "error",
+                 "unix"
+             ],
+             "quotes": [
+                 "error",
+                 "single"
+             ],
+             "semi": [
+                 "error",
+                 "always"
+             ]
+         }
+     };
+</pre>
+
+=== How To Run ESLint ===
+* package.json needs to be revised
+** Current
+<pre>
+       "scripts": {
+         "start": "node server.js",
+         "lint": "eslint **/*.js --quiet",
+         "fix": "eslint --fix .",
+         "test": "npm run lint && cross-env NODE_ENV=test mocha -u tdd --reporter spec --exit"
+       },
+</pre>
+** Revise
+<pre>
+       "scripts": {
+         "start": "node server.js",
+         "lint": "./node_modules/.bin/eslint *.js config models routes public/js --quiet",
+         "fix": "./node_modules/.bin/eslint --fix .",
+         "test": "npm run lint && cross-env NODE_ENV=test mocha -u tdd --reporter spec --exit"
+       },
 </pre>
